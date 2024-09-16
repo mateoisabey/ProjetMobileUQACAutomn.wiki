@@ -9,7 +9,7 @@
 ### Matéo
  * Java qui se rapproche du Kotlin ce qui me sera utile pour le projet.
  * Je suis familier au format XML.
- * J'ai déjà un peu travailler sur Androïde Studio l'environnement m'est donc un peu familier.
+ * J'ai déjà un peu travailler sur Android Studio l'environnement m'est donc un peu familier.
 
 ### Marius
 
