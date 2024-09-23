@@ -49,4 +49,4 @@ Le travail en équipe est pour moi la meilleure façon de travailler. j'ai des f
 
 ### Marius
 
-Le travail en équipe favorise la collaboration et l’échange d’idées, permettant à chacun de contribuer selon ses forces.
+Le travail en équipe favorise la collaboration et l’échange d’idées pour la réalisation d'un projet. Personnellement, je m’adapte facilement aux différentes dynamiques de groupe.
