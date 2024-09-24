@@ -1,15 +1,17 @@
-# Nom de l'application ou du projet
+# Présentation du projet
 
-# Concept général
+## Nom de l'application ou du projet
 
-# Caractéristiques principales (fonctionnalités)
+## Concept général
 
-# Existant, concurrence, compétition
+## Caractéristiques principales (fonctionnalités)
 
-# Public cible
+## Existant, concurrence, compétition
 
-# Flux d'utilisation
+## Public cible
 
-# Croquis
+## Flux d'utilisation
 
-# Prototype fil de fer
+## Croquis
+
+## Prototype fil de fer
