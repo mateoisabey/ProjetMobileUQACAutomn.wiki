@@ -27,6 +27,11 @@ Cette application vise les étudiants de l’Université du Québec à Chicoutim
 
 Le flux d’utilisation de l’application XXXX commence par une authentification réservée aux étudiants de l’UQAC, suivie de la sélection des sports favoris. L’utilisateur peut ensuite consulter les événements sportifs disponibles, s’inscrire à ceux correspondant à ses préférences, et recevoir des notifications lorsqu’un match pour son sport favori est planifié.
 
+
 ## Croquis
+
+[ecran d'acceuil.pdf](https://github.com/user-attachments/files/17181755/ecran.d.acceuil.pdf)
+[Persona.pdf](https://github.com/user-attachments/files/17181756/Persona.pdf)
+[usage.pdf](https://github.com/user-attachments/files/17181757/usage.pdf)
 
 ## Prototype fil de fer
