@@ -31,8 +31,15 @@ Le flux d’utilisation de l’application XXXX commence par une authentificatio
 ## Croquis
 
 [Persona.pdf](https://github.com/user-attachments/files/17181756/Persona.pdf)
+
 [usage.pdf](https://github.com/user-attachments/files/17181757/usage.pdf)
 
+[Je crée une anonce.pdf](https://github.com/user-attachments/files/17182184/Je.cree.une.anonce.pdf)
+
+[Je veux regarder mes infos.pdf](https://github.com/user-attachments/files/17182188/Je.veux.regarder.mes.infos.pdf)
+
 ## Prototype fil de fer
+
+[Formulaire.pdf](https://github.com/user-attachments/files/17182196/Formulaire.pdf)
 
 [ecran d'acceuil.pdf](https://github.com/user-attachments/files/17181755/ecran.d.acceuil.pdf)
