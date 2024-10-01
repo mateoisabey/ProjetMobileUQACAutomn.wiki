@@ -17,7 +17,7 @@ L’application MEETCH propose une authentification sécurisée, réservée aux 
 
 ## Existant, concurrence, compétition
 
-Des applications comme AtClub (application de rencontre entre sportifs), Potesport (application sportive qui met également en relation les sportifs), et Strava (pour connecter des athlètes autour d’activités sportives) offrent des concepts similaires. Néanmoins, ces applications sont plus axées sur les rencontres de personnes pour faire du sport ensemble que sur l’activité sportive en elle-même. De plus, elles ne se limitent pas à une communauté universitaire comme l’UQAC.
+Des applications comme AtClub (application de rencontre entre sportifs), Smatch (application sportive qui met également en relation les sportifs), et Strava (pour connecter des athlètes autour d’activités sportives) offrent des concepts similaires. Néanmoins, ces applications sont plus axées sur les rencontres de personnes pour faire du sport ensemble que sur l’activité sportive en elle-même. De plus, elles ne se limitent pas à une communauté universitaire comme l’UQAC.
 
 ## Public cible
 
