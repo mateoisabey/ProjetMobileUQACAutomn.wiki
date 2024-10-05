@@ -42,7 +42,7 @@ Le flux d’utilisation de l’application MEETCH commence par une authentificat
 [ecran d'acceuil.pdf](https://github.com/user-attachments/files/17181755/ecran.d.acceuil.pdf)
 
 ## Prototype fil de fer
-<img width="950" alt="Capture d’écran 2024-10-05 à 14 18 22" src="https://github.com/user-attachments/assets/b72ccdfe-b42b-467b-8dc7-dadb571c02d8">
+
 <img width="950" alt="Capture d’écran 2024-10-05 à 14 18 22" src="https://github.com/user-attachments/assets/a5dafa5a-e07b-43c1-8a8b-d2252393647c">
 
 
