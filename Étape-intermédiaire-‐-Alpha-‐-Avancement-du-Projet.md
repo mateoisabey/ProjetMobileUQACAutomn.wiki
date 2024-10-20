@@ -1,0 +1,18 @@
+## Avancement du projet
+
+Nous avons développé un formulaire de connexion et d’inscription. Les fonctionnalités ne sont pas lié à une base de données, les navigations entre les pages Accueil / Messagerie / Profil fonctionnent correctement.
+
+## Modifications apportées
+
+
+## Problèmes rencontrés
+
+
+## Instructions pour tester l’application
+
+1.	Clonez le dépôt GitHub
+2.	Ouvrez l’application sur Android Studio
+3.	Lancez l’application sur un émulateur ou un appareil Android.
+4.	Inscription avec un nouvel utilisateur via le formulaire d’inscription ou connectez vous.
+5.	Naviguez entre les différentes pages (profil, messagerie) 
+
