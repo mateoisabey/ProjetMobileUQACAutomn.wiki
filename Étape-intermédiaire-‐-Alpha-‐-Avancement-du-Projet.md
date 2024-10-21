@@ -4,9 +4,11 @@ Nous avons développé un formulaire de connexion et d’inscription. Les foncti
 
 ## Modifications apportées
 
+Initialisation de la majorité des screen qui nous permettent de naviguer dans l’application 
 
 ## Problèmes rencontrés
 
+Initialisation de la base de donnée (essaie d’utilisation d’une base firebase) 
 
 ## Instructions pour tester l’application
 
