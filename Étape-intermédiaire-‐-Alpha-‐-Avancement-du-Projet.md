@@ -8,7 +8,16 @@ Initialisation de la majorité des screen qui nous permettent de naviguer dans l
 
 ## Problèmes rencontrés
 
-Initialisation de la base de donnée (essaie d’utilisation d’une base firebase) 
+Initialisation de la base de donnée (essai d’utilisation d’une base firebase) 
+
+## Tâches à réaliser
+
+* Peaufiner le visuel des interfaces des différents écrans
+* Intégration de Firebase pour la base de données
+* Mettre à jour le formulaire Inscription / Connexion avec les champ nécessaires
+* Mise en place des fonctionnalités de messagerie (implémenter un système de messagerie en temps réel)
+* Ajouter la gestion des conversations et des messages privés entre les utilisateurs
+
 
 ## Instructions pour tester l’application
 
