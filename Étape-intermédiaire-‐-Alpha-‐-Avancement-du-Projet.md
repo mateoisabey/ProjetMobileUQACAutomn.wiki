@@ -1,6 +1,6 @@
 ## Avancement du projet
 
-Nous avons développé un formulaire de connexion et d’inscription. Les fonctionnalités ne sont pas lié à une base de données, les navigations entre les pages Accueil / Messagerie / Profil fonctionnent correctement.
+Nous avons développé un formulaire de connexion et d’inscription. Les fonctionnalités ne sont pas lié à une base de données, les navigations entre les pages Accueil / Messagerie / Profil fonctionnent correctement. Dark Mode -> OK
 
 ## Modifications apportées
 
