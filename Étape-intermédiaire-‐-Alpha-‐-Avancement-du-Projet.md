@@ -18,6 +18,7 @@ Initialisation de la base de donnée (essai d’utilisation d’une base firebas
 * Mise en place des fonctionnalités de messagerie (implémenter un système de messagerie en temps réel)
 * Ajouter la gestion des conversations et des messages privés entre les utilisateurs
 * Mettre en place la gestion des utilisateurs
+* Système de notifications
 
 
 ## Instructions pour tester l’application
