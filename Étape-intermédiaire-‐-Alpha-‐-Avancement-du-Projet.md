@@ -22,12 +22,12 @@ Initialisation de la base de donnée (essai d’utilisation d’une base firebas
 
 ## Instructions pour tester l’application
 
-1.	Clonez le dépôt GitHub
-2.	Ouvrez l’application sur Android Studio
-3.	Lancez l’application sur un émulateur ou un appareil Android.
-4.	Accepter ou décliner les activités proposées
-5.      Naviguez entre les différentes pages (profil, messagerie) 
-6.      Dans la messagerie : voir mes conversations / Accepter ou decliner les offres pour faire du sport
-7.      Ajouter une activité en y renseignant les différentes informations
-8.      Voir les informations de mon profil
+1. Clonez le dépôt GitHub
+2. Ouvrez l’application sur Android Studio
+3. Lancez l’application sur un émulateur ou un appareil Android.
+4. Accepter ou décliner les activités proposées
+5. Naviguez entre les différentes pages (profil, messagerie) 
+6. Dans la messagerie : voir mes conversations / Accepter ou decliner les offres pour faire du sport
+7. Ajouter une activité en y renseignant les différentes informations
+8. Voir les informations de mon profil
 
