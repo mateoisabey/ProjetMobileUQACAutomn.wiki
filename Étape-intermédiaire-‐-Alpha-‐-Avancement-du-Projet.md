@@ -1,6 +1,6 @@
 ## Avancement du projet
 
-Nous avons développé un formulaire de connexion et d’inscription. Les fonctionnalités ne sont pas lié à une base de données, les navigations entre les pages Accueil / Messagerie / Profil fonctionnent correctement. Dark Mode -> OK
+Les fonctionnalités ne sont pas lié à une base de données, les navigations entre les pages Accueil / Messagerie / Profil fonctionnent correctement. Dark Mode -> OK
 
 ## Modifications apportées
 
@@ -14,7 +14,6 @@ Initialisation de la base de donnée (essai d’utilisation d’une base firebas
 
 * Peaufiner le visuel des interfaces des différents écrans
 * Intégration de Firebase pour la base de données
-* Mettre à jour le formulaire Inscription / Connexion avec les champ nécessaires
 * Mise en place des fonctionnalités de messagerie (implémenter un système de messagerie en temps réel)
 * Ajouter la gestion des conversations et des messages privés entre les utilisateurs
 * Mettre en place la gestion des utilisateurs
