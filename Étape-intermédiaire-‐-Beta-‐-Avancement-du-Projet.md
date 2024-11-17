@@ -35,3 +35,13 @@ Toutes les données sont désormais reliés avec la base de données. On retrouv
 7. Ajouter une activité en y renseignant les différentes informations
 8. Voir les informations de mon profil / modifier ces informations
 
+
+5 Questions : 
+
+1. Que pensez-vous de l’interface utilisateur ? Est-elle intuitive et facile à utiliser ?
+2. Y a-t-il une fonctionnalité que vous aimeriez voir ajoutée ou améliorée ?
+3. Est-ce que les informations affichées (sports pratiqués, niveau, disponibilité) sont suffisantes pour choisir un partenaire de sport ?
+4. Est-ce que les fonctionnalités de messagerie et de planification de sessions sportives sont pratiques à utiliser ?
+5. Rencontrez-vous des bugs ou des problèmes techniques ? Si oui, lesquels ?
+
+
