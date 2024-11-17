@@ -1,0 +1,37 @@
+## Avancement du projet
+
+Toutes les données sont désormais reliés avec la base de données. On retrouve donc les données de connexion / inscription et modification du mot de passe relatifs aux utilisateurs, ainsi que les messages des conversations entre eux.
+
+## Modifications apportées
+
+* Base de données intégrée à l'application
+* Connexion / inscription / Modification du mot de passe et des informations reliés à un compte sont fonctionnels et en lien avec la base de données
+* Lors de la création d'une activité, celle-ci apparaît donc bien sur tous les autres comptes utilisateurs sauf celui de celui qui à poster l'annonce
+* Lorsque une activité à été aimée par un utilisateur, celui qui l'a posté reçoit un invitation pour discuter avec la personne qui a aimée l'activité qu'il peut accepter ou décliner. Pareillement quand une activité a été ignorée elle n'apparaît plus dans le fils des activités de l'utilisateur.
+* Les messages entre ces deux personnes fonctionnent bien et ils sont donc bien enregistrés dans la base de données
+* Modification du thème de la page principale de l'application en accord avec les couleurs du logo
+
+
+
+## Problèmes rencontrés
+
+* Les invitations lorsqu'une activité à été aimée par un utilisateurs et les différents messages entre les utilisateurs ne sont pas instantané  -> ajout d'un listener pour régler le soucis.
+* Mise en place des éléments en lien avec la BDD (Messagerie, Creation ou Connexion de compte ...)
+
+## Tâches à réaliser
+
+* Peaufiner le visuel des interfaces de la page : Message et Ajout
+* Système de notifications
+
+
+## Instructions pour tester l’application
+
+1. Clonez le dépôt GitHub
+2. Ouvrez l’application sur Android Studio
+3. Créer un compte ou se connecter
+4. Accepter ou décliner les activités proposées
+5. Naviguez entre les différentes pages (profil, messagerie) 
+6. Dans la messagerie : voir mes conversations / Accepter ou decliner les offres pour faire du sport
+7. Ajouter une activité en y renseignant les différentes informations
+8. Voir les informations de mon profil / modifier ces informations
+
