@@ -1,6 +1,6 @@
 ## Avancement du projet
 
-Toutes les données sont désormais reliés avec la base de données. On retrouve donc les données de connexion / inscription et modification du mot de passe relatifs aux utilisateurs, ainsi que les messages des conversations entre eux.
+Toutes les données sont désormais reliés avec la base de données. On retrouve donc les données de connexion / inscription et modification du mot de passe relatifs aux utilisateurs, ainsi que les messages des conversations entre eux. Le projet a également bien avancer sur la partie de gestion des différentes annonces et la partie messagerie.
 
 ## Modifications apportées
 
