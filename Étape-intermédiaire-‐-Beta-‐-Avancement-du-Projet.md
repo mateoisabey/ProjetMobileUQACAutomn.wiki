@@ -10,6 +10,7 @@ Toutes les données sont désormais reliés avec la base de données. On retrouv
 * Lorsque une activité à été aimée par un utilisateur, celui qui l'a posté reçoit un invitation pour discuter avec la personne qui a aimée l'activité qu'il peut accepter ou décliner. Pareillement quand une activité a été ignorée elle n'apparaît plus dans le fils des activités de l'utilisateur.
 * Les messages entre ces deux personnes fonctionnent bien et ils sont donc bien enregistrés dans la base de données
 * Modification du thème de la page principale de l'application en accord avec les couleurs du logo
+* Ajout de la déconnection
 
 
 
@@ -21,7 +22,6 @@ Toutes les données sont désormais reliés avec la base de données. On retrouv
 ## Tâches à réaliser
 
 * Peaufiner le visuel des interfaces de la page : Message et Ajout
-* Ajouter la possibilité de se déconnecter
 * Système de notifications
 
 
