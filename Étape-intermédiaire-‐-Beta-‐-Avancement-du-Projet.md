@@ -21,6 +21,7 @@ Toutes les données sont désormais reliés avec la base de données. On retrouv
 ## Tâches à réaliser
 
 * Peaufiner le visuel des interfaces de la page : Message et Ajout
+* Ajouter la possibilité de se déconnecter
 * Système de notifications
 
 
