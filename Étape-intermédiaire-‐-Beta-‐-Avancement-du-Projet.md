@@ -30,6 +30,13 @@ Toutes les données sont désormais reliés avec la base de données. On retrouv
 * Ajout des images pour les activité visibles dans le fil
 * Ajout des cookies pour rester connecté même quand on ferme l'application
 * Regler le splashScreen
+* Informations du profil de la personne sur la conv
+* retour en arrière dans l'ajout d’activité
+* ajouter le scroll des conversations
+* Accepter ou refuser sur le détail
+* Pseudo a la place de nom 
+* Ajouter les notifs / encadrements 
+
 
 
 ## Instructions pour tester l’application
