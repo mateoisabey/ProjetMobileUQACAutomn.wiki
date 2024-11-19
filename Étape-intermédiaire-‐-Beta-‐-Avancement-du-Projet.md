@@ -26,6 +26,8 @@ Toutes les données sont désormais reliés avec la base de données. On retrouv
 
 * Peaufiner le visuel des interfaces de la page : Message et Ajout
 * Système de notifications
+* Modification de la selection des sports via une liste déroulante
+* Ajout des images pour les activité visibles dans le fil
 
 
 ## Instructions pour tester l’application
