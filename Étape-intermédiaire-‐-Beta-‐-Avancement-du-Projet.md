@@ -29,6 +29,7 @@ Toutes les données sont désormais reliés avec la base de données. On retrouv
 * Modification de la selection des sports via une liste déroulante
 * Ajout des images pour les activité visibles dans le fil
 * Ajout des cookies pour rester connecté même quand on ferme l'application
+* Regler le splashScreen
 
 
 ## Instructions pour tester l’application
