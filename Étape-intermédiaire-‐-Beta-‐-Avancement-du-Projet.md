@@ -7,16 +7,19 @@ Toutes les données sont désormais reliés avec la base de données. On retrouv
 * Base de données intégrée à l'application
 * Connexion / inscription / Modification du mot de passe et des informations reliés à un compte sont fonctionnels et en lien avec la base de données
 * Lors de la création d'une activité, celle-ci apparaît donc bien sur tous les autres comptes utilisateurs sauf celui de celui qui à poster l'annonce
-* Lorsque une activité à été aimée par un utilisateur, celui qui l'a posté reçoit un invitation pour discuter avec la personne qui a aimée l'activité qu'il peut accepter ou décliner. Pareillement quand une activité a été ignorée elle n'apparaît plus dans le fils des activités de l'utilisateur.
-* Les messages entre ces deux personnes fonctionnent bien et ils sont donc bien enregistrés dans la base de données
+* Lorsque une activité à été aimée par un utilisateur, celui qui l'a posté reçoit un invitation instantanée pour discuter avec la personne qui a aimée l'activité qu'il peut accepter ou décliner. Pareillement quand une activité a été ignorée elle n'apparaît plus dans le fils des activités de l'utilisateur.
+* Les messages entre ces deux personnes fonctionnent bien en temps réel et ils sont donc bien enregistrés dans la base de données
 * Modification du thème de la page principale de l'application en accord avec les couleurs du logo
-* Ajout de la déconnection
+* Modification du design de la page concernant une conversation (ajout des messages envoyés dans une bulle verte et les messages reçus dans une bulle rouge)
+* Ajout également du nom de l'utilisateur concerné dans la conversation (en haut)
+* Lorsque une activité à été aimée par un utilisateur, dans la page des conversations un encadrement sur l'invitation indique qu'il y a eu une nouvelle demande par un encadrement
+* Ajout de la déconnexion
 
 
 
 ## Problèmes rencontrés
 
-* Les invitations lorsqu'une activité à été aimée par un utilisateurs et les différents messages entre les utilisateurs ne sont pas instantané  -> ajout d'un listener pour régler le soucis.
+* Difficulté a ajouter le listener pour que les invitations (lorsqu'une activité à été aimée par un utilisateurs) et les différents messages entre les utilisateurs soient instantané
 * Mise en place des éléments en lien avec la BDD (Messagerie, Creation ou Connexion de compte ...)
 
 ## Tâches à réaliser
