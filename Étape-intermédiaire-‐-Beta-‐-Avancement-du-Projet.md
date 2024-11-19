@@ -36,6 +36,8 @@ Toutes les données sont désormais reliés avec la base de données. On retrouv
 * Accepter ou refuser sur le détail
 * Pseudo a la place de nom 
 * Ajouter les notifs / encadrements 
+* Enlever la barre de navigation a la deconnexion
+* Nom des conversations (ajouter l'activité)
 
 
 
