@@ -27,7 +27,7 @@ Toutes les données sont désormais reliés avec la base de données. On retrouv
 * Peaufiner le visuel des interfaces de la page : Message et Ajout *
 * Modification de la selection des sports via une liste déroulante *
 * Ajout des images pour les activité visibles dans le fil
-* Regler le splashScreen
+* Regler le splashScreen *
 * Informations du profil de la personne sur la conv *
 * retour en arrière dans l'ajout d’activité *
 * ajouter le scroll des conversations *
@@ -35,7 +35,7 @@ Toutes les données sont désormais reliés avec la base de données. On retrouv
 * Pseudo a la place de nom *
 * Ajouter les notifs / encadrements *
 * Enlever la barre de navigation a la deconnexion
-* Nom des conversations (ajouter l'activité) 
+* Nom des conversations (ajouter l'activité) *
 
 
 
