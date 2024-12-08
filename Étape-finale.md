@@ -28,7 +28,7 @@ On obtiens une moyenne de 83,5 sur les résultats de nos test. Ce qui est un bon
 
 <img width="935" alt="Capture d’écran 2024-12-08 à 15 49 51" src="https://github.com/user-attachments/assets/20347720-6b3d-438d-8d97-6656c2103881">
 
-Question avec le pire score :
+Question avec le score le plus faible :
 * Je voudrais utiliser ce système fréquemment
 * Il y a trop d’incohérences dans ce système
 
