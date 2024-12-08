@@ -3,6 +3,7 @@
 * Connexion / inscription / Modification du mot de passe et des informations reliés à un compte sont fonctionnels et en lien avec la base de données
 * Ajout des sports revisité (avant il fallait les séparer par une virgule dans un champ de texte. Maintenant on peut les ajouter un par un et les supprimer avec l'icone de la poubelle).
 * Lors de la création d'une activité, celle-ci apparaît donc bien sur tous les autres comptes utilisateurs sauf celui de celui qui à poster l'annonce
+* Fonctionnalité de swipe fonctionnelle
 * Lorsque une activité à été aimée par un utilisateur, celui qui l'a posté reçoit un invitation instantanée pour discuter avec la personne qui a aimée l'activité qu'il peut accepter ou décliner. Pareillement quand une activité a été ignorée elle n'apparaît plus dans le fils des activités de l'utilisateur.
 * Les messages entre ces deux personnes fonctionnent bien en temps réel et ils sont donc bien enregistrés dans la base de données
 * Notification avec un point rouge pour les nouveaux messages
