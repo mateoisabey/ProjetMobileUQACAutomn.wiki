@@ -16,7 +16,7 @@
 
 # Fonctions a faire idéalement
 
-* Notifications intégrés sur le telephone
+* Notifications intégrés sur le telephone pour pouvoir être informé des matchs sportifs et des messages en temps réel
 * Ajouts des images : en cours de développement avec quelques bug a corriger.
 
 # Test d'utilisabilité
