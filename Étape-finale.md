@@ -14,3 +14,5 @@ On obtiens une moyenne de 83,5 sur les résultats de nos test. Ce qui est un bon
 Question avec le pire score :
 * Je voudrais utiliser ce système fréquemment
 * Il y a trop d’incohérences dans ce système
+
+Nous pouvons grace a ces résultats dire que les tests ont surement été tester par le mauvais groupe de personne. (Testeurs n'aillant pas d'attrait pour le sport)
