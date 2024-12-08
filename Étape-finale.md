@@ -4,10 +4,10 @@
 * Lors de la création d'une activité, celle-ci apparaît donc bien sur tous les autres comptes utilisateurs sauf celui de celui qui à poster l'annonce
 * Lorsque une activité à été aimée par un utilisateur, celui qui l'a posté reçoit un invitation instantanée pour discuter avec la personne qui a aimée l'activité qu'il peut accepter ou décliner. Pareillement quand une activité a été ignorée elle n'apparaît plus dans le fils des activités de l'utilisateur.
 * Les messages entre ces deux personnes fonctionnent bien en temps réel et ils sont donc bien enregistrés dans la base de données
-* Notification avec un point rouge pour les messages
+* Notification avec un point rouge pour les nouveaux messages
 * Modification du thème de la page principale de l'application en accord avec les couleurs du logo
 * Modification du design de la page concernant une conversation (ajout des messages envoyés dans une bulle verte et les messages reçus dans une bulle rouge)
-* Ajout également du nom de l'utilisateur concerné dans la conversation (en haut)
+* Ajout également du nom de l'utilisateur concerné dans la conversation (en haut) avec ses informations disponible si on click sur le nom de l'utilisateur (lien souligné avec une couleur qui incite a clicker)
 * Lorsque une activité à été aimée par un utilisateur, dans la page des conversations un encadrement sur l'invitation indique qu'il y a eu une nouvelle demande par un encadrement
 * Possibilité de se déconnecter
 
