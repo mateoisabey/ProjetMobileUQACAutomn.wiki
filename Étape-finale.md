@@ -33,3 +33,4 @@ Question avec le score le plus faible :
 * Il y a trop d’incohérences dans ce système
 
 Nous pouvons grace a ces résultats dire que les tests ont surement été tester par le mauvais groupe de personne. (Testeurs n'aillant pas d'attrait pour le sport)
+Pour la deuxième question le problème venait de manque de d'affordance dans certains écrans.(ce qui a été corrigé)
