@@ -16,3 +16,4 @@ Question avec le pire score :
 * Il y a trop d’incohérences dans ce système
 
 Nous pouvons grace a ces résultats dire que les tests ont surement été tester par le mauvais groupe de personne. (Testeurs n'aillant pas d'attrait pour le sport)
+Le mauvais score sur la question des incoherences vient de problème de visibilité. ce sont des problème qui ont été résolu
